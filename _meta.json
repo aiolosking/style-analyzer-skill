@@ -1,0 +1,5 @@
+{
+  "name": "style-analyzer",
+  "version": "1.0.0",
+  "description": "Analyze and mimic an author's writing style based on multiple text samples."
+}
